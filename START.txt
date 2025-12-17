@@ -1,0 +1,2 @@
+cd /Users/siddhantamin/Downloads/ml_deployment && ./start.sh
+
